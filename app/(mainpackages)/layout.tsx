@@ -4,9 +4,18 @@ import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 function MainLayout({ children }: { children: React.ReactNode }) {
   return (
     <div>
-      <SidebarProvider>
+      <SidebarProvider
+        defaultOpen={false}
+        style={
+          {
+            "--sidebar-width": "180px",
+            "--sidebar-width-mobile": "280px",
+            "--sidebar-width-icon": "60px",
+          } as React.CSSProperties
+        }
+      >
         <AppSidebar />
-        <main>
+        <main className="w-full">
           <SidebarTrigger />
           {children}
         </main>

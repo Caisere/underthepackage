@@ -14,7 +14,7 @@ const navbarData = [
 
 export function Navbar() {
   return (
-    <section className="max-w-7xl p-2 w-full mx-auto fixed left-0 top-0 right-0 border-b border-b-border-light">
+    <section className="max-w-7xl w-full mx-auto ">
       <div className="flex md:flex-row md:justify-between md:items-center">
         <Link
           href="/"
@@ -29,8 +29,9 @@ export function Navbar() {
               key={nav.label}
               className="font-syne text-lg hover:text-accent-hover transition-colors duration-300"
             >
-              {"//"}
+              {"<"}
               {nav.label}
+              {"/>"}
             </Link>
           ))}
           <Link

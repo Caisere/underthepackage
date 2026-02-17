@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import {JetBrains_Mono, Syne } from "next/font/google";
 import "./globals.css";
-import { Navbar } from "@/components/layouts/navbar";
 
 const syne = Syne({
   variable: "--font-syne",
@@ -28,7 +27,7 @@ export default function RootLayout({
       <body
         className={`${jetBrainsMono.className} ${jetBrainsMono.variable} ${syne.variable} antialiased`}
       >
-        <main className="max-w-7xl p-2 w-full mx-auto">
+        <main>
           {children}
         </main>
       </body>

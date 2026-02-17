@@ -2,11 +2,11 @@ import { Navbar } from "@/components/layouts/navbar";
 
 function MainLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div>
-      <header className="w-full">
+    <div className="w-full relative">
+      <header className="fixed left-0 top-0 right-0 border-b border-b-border-light/20 w-full bg-white p-4 dark:bg-accent">
         <Navbar />
       </header>
-      <main className="mt-24">{children}</main>
+      <main className="max-w-7xl p-2 w-full mx-auto mt-24">{children}</main>
     </div>
   );
 }
