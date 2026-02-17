@@ -27,8 +27,10 @@ export default function RootLayout({
     <html lang="en">
       <body
         className={`${jetBrainsMono.className} ${jetBrainsMono.variable} ${syne.variable} antialiased`}
-      > 
-        {children}
+      >
+        <main className="max-w-7xl p-2 w-full mx-auto">
+          {children}
+        </main>
       </body>
     </html>
   );

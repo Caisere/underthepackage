@@ -8,7 +8,7 @@ import {
 
 export function AppSidebar() {
   return (
-    <Sidebar>
+    <Sidebar className="bg-amber-300">
       <SidebarHeader />
       <SidebarContent>
         <SidebarGroup />

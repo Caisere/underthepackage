@@ -35,7 +35,7 @@ export function Navbar() {
           ))}
           <Link
             href="/bcrypt"
-            className="text-text font-bold text-lg bg-secondary-text p-3 rounded-full"
+            className="font-syne text-text font-bold text-lg bg-secondary-text p-3 rounded-full"
           >
             Start Learning
           </Link>
