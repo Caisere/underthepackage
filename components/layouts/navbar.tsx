@@ -15,7 +15,7 @@ const navbarData = [
 
 export function Navbar() {
   return (
-    <section className="max-w-7xl w-full mx-auto ">
+    <section className="max-w-7xl w-full mx-auto">
       <div className="flex md:flex-row md:justify-between md:items-center">
         <Link
           href="/"
@@ -35,12 +35,6 @@ export function Navbar() {
               {"/>"}
             </Link>
           ))}
-          {/* <Link
-            href="/bcrypt"
-            className="font-syne text-text font-bold text-lg bg-secondary-text p-3 rounded-full"
-          >
-            Start Learning
-          </Link> */}
           <ThemeToggle />
         </nav>
       </div>
