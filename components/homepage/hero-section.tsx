@@ -33,7 +33,7 @@ export function HeroSection () {
         <p className="mt-2 text-[16px] max-w-[580px] text-text-secondary dark:text-text-primary">
           <strong>underthepackage.dev</strong> is where you go beneath it.
         </p>
-        <div className="flex gap-4 mt-6">
+        <div className="flex flex-col md:flex-row gap-4 mt-6">
           <Link
             href="/bcrypt"
             className="inline-block bg-accent4 text-bg font-bold text-sm px-7 py-3.5 rounded-sm transition-all duration-200 hover:scale-[0.99] active:scale-[0.97] cursor-pointer hover:bg-accent-hover hover:-translate-y-0.5"

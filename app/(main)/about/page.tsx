@@ -16,7 +16,7 @@ function Page() {
           </span>
         </div>
       </section>
-      <section className="flex items-start justify-between border-b border-b-border-light/20 py-12 relative">
+      <section className="flex flex-col-reverse gap-2 md:flex-row items-start justify-between border-b border-b-border-light/20 py-12 relative">
         <div className="flex flex-col gap-4 max-w-[400px] md:max-w-[600px] lg:max-w-[700px] w-full text-muted-foreground text-[16px] md:text-lg  lg:text-xl font-syne">
           <p className="leading-9 -tracking-wide">
             Every junior developer knows the feeling — you follow the docs, the
@@ -66,7 +66,7 @@ function Page() {
             who are still figuring things out — and aren&apos;t ashamed of it.
           </p>
         </div>
-        <div className="max-w-[350px] border-l-4 border border-l-accent-hover px-6 py-8 rounded-lg text-muted-foreground sticky top-0 right-0">
+        <div className="max-w-[350px] border-l-4 border border-l-accent-hover px-6 py-8 rounded-lg text-muted-foreground sticky top-0 right-0 z-40 md:z-0 bg-bg">
           <div className="flex flex-col gap-1 w-[90%] text-[12px] md:text-sm font-syne">
             <span>
               The best engineers aren&apos;t the ones who know the most

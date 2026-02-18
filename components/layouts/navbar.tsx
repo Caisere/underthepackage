@@ -12,18 +12,17 @@ const navbarData = [
   },
 ];
 
-
 export function Navbar() {
   return (
     <section className="max-w-7xl w-full mx-auto">
       <div className="flex md:flex-row md:justify-between md:items-center">
         <Link
           href="/"
-          className="border-accent text-accent4 font-bold text-2xl"
+          className="border-accent text-accent4 font-bold text-lg md:text-2xl"
         >
           {`<UnderThePackage/>`}
         </Link>
-        <nav className="flex gap-4 items-center">
+        <nav className="hidden md:flex gap-4 items-center">
           {navbarData.map((nav) => (
             <Link
               href={nav.route}

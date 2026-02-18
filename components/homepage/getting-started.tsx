@@ -13,7 +13,7 @@ export function GetttingStarted () {
           </h2>
           <Link
             href="/bcrypt"
-            className="inline-block bg-accent4 text-bg font-bold text-[0.95rem] px-[26px] py-[13px] rounded transition-all duration-200 hover:scale-[0.98] active:scale-[0.95] cursor-pointer mt-2"
+            className="inline-block bg-accent4 text-bg font-bold text-[0.95rem] px-[26px] py-[13px] rounded transition-all duration-200 hover:scale-[0.98] active:scale-[0.95] cursor-pointer mt-2 md:max-w-[50%] w-full"
           >
             Open bcrypt →
           </Link>
