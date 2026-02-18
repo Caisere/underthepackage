@@ -1,7 +1,7 @@
 import { AvailablePackages } from "@/components/homepage/available-packages";
-import { GetttingStarted } from "@/components/homepage/getting-started";
 import { HeroSection } from "@/components/homepage/hero-section";
 import { HowItWorks } from "@/components/homepage/how-it-work";
+import { CTABanner } from "@/components/layouts/cta-banner";
 
 
 
@@ -11,7 +11,10 @@ export default function Home() {
       <HeroSection />
       <HowItWorks />
       <AvailablePackages />
-      <GetttingStarted />
+      <CTABanner
+        title="ready to finally understand your tools?"
+        description="Start with something you've already used."
+      />
     </div>
   );
 }

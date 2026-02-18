@@ -4,6 +4,9 @@ import { PACKAGES } from "@/lib/constant";
 import { useState } from "react";
 import { PackagesStats } from "./packages-stats";
 import { PackagesCategories } from "./packages-categories";
+import { Button } from "../ui/button";
+import { X } from "lucide-react";
+import { Input } from "../ui/input";
 
 export function SearchBar() {
   const [searchQuery, setSearchQuery] = useState<string>("");
@@ -42,20 +45,20 @@ export function SearchBar() {
             d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
           />
         </svg>
-        <input
+        <Input
           type="text"
           placeholder="Search packages... (bcrypt, axios, dotenv)"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
-          className="w-full bg-bg-card border border-border-light rounded-xl pl-12 pr-4 py-3.5 text-text-primary placeholder:text-muted focus:outline-none focus:border-secondary-text transition-colors font-mono text-sm"
+          className="w-full bg-transparent border border-border-light rounded-sm pl-12 pr-4 py-4 text-text-muted placeholder:text-text-muted focus:outline-none focus:border-secondary-text transition-colors font-mono text-sm"
         />
         {searchQuery && (
-          <button
+          <Button
             onClick={() => setSearchQuery("")}
-            className="absolute right-4 top-1/2 -translate-y-1/2 text-muted hover:text-secondary-text transition-colors"
+            className="absolute right-0 top-1/2 -translate-y-1/2 text-muted hover:text-secondary-text transition-colors duration-300 cursor-pointer"
           >
-            ✕
-          </button>
+            <X />
+          </Button>
         )}
       </div>
       <PackagesStats

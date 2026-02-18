@@ -10,7 +10,10 @@ export default function PackagesPage() {
       <div className="container mx-auto px-6 max-w-[7xl]">
         <PackagesHero />
         <SearchBar />
-        <CTABanner />
+        <CTABanner
+          title="ready to start learning? "
+          description="Pick a package you've used but never understood. "
+        />
       </div>
     </div>
   );
