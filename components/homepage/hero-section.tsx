@@ -13,9 +13,13 @@ export function HeroSection () {
           </span>
           <p className="text-sm font-light">npm install understanding</p>
         </Badge>
-        <h1 className="max-w-[820px] w-full tracking-widest font-extrabold -leading-7 text-6xl flex flex-col">
-          <span className="">Every package has a story.</span>
-          <span className="text-accent4">Most developers never read it.</span>
+        <h1 className="max-w-[900px] w-full tracking-widest font-extrabold -leading-7 text-6xl flex flex-col">
+          <span className="text-secondary-foreground text-3xl md:text-4xl lg:text-7xl">
+            Every package has a story.
+          </span>
+          <span className="text-accent4 text-3xl md:text-4xl lg:text-7xl">
+            Most developers never read it.
+          </span>
         </h1>
         <p className="max-w-[600px] leading-7 mt-4 font-syne text-[16px] tracking-wider">
           You&apos;ve typed{" "}
