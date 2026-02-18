@@ -52,3 +52,26 @@ export const packagesCovered = [
     route: "",
   },
 ];
+
+export const ourApproach = [
+  {
+    id: 1,
+    title: "No jargon for jargon's sake",
+    description: "If a word doesn't help you understand, we don't use it.",
+  },
+  {
+    id: 2,
+    title: "Analogies first, code second",
+    description: "The concept has to make sense before the syntax does.",
+  },
+  {
+    id: 3,
+    title: "Built for beginners",
+    description: "Not dumbed down — just explained properly. There's a difference.",
+  },
+  {
+    id: 4,
+    title: "Honest about complexity",
+    description: "Some things are genuinely tricky. We say so, then explain them anyway.",
+  },
+];
