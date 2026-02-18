@@ -7,7 +7,7 @@ function MainLayout({ children }: { children: React.ReactNode }) {
       <header className="fixed left-0 top-0 right-0 border-b border-b-border-light/20 w-full bg-white p-4 dark:bg-bg-card z-50">
         <Navbar />
       </header>
-      <main className="max-w-7xl p-2 w-full mx-auto mt-24">{children}</main>
+      <main className="max-w-7xl px-4 w-full mx-auto mt-24">{children}</main>
       <Footer />
     </div>
   );

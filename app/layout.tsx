@@ -37,7 +37,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <ViewTransitions>
-            <main className="px-4">{children}</main>
+            <main>{children}</main>
           </ViewTransitions>
         </ThemeProvider>
       </body>

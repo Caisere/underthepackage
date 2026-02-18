@@ -3,7 +3,7 @@ import { CurrentYear } from "./current-year";
 
 export function Footer() {
   return (
-    <footer className="bg-bg py-8">
+    <footer className="bg-bg py-8 px-4">
       <div className="max-w-7xl p-2 w-full mx-auto flex justify-center flex-col gap-4">
         <div className="flex flex-col gap-4 md:flex-row md:gap-0 justify-between items-start">
           <div className="flex flex-col gap-2">
