@@ -5,7 +5,8 @@ import {
   SidebarGroup,
   SidebarHeader,
 } from "@/components/ui/sidebar";
-import Link from "next/link";
+import { Link } from "next-view-transitions";
+
 
 const packages = [
   {

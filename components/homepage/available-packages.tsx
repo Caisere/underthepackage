@@ -1,6 +1,6 @@
 import { packagesCovered } from "@/lib/constant";
 import { ArrowRight } from "lucide-react";
-import Link from "next/link";
+import { Link } from "next-view-transitions";
 
 export function AvailablePackages () {
   return (

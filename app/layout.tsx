@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import {JetBrains_Mono, Syne } from "next/font/google";
+import { JetBrains_Mono, Syne } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/layouts/theme-provider";
+import { ViewTransitions } from "next-view-transitions";
 
 const syne = Syne({
   variable: "--font-syne",
   subsets: ["latin"],
-})
+});
 
 const jetBrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
@@ -15,7 +16,8 @@ const jetBrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "UnderThePackage",
-  description: "Home of Packages, that speak on how packages work under the hood",
+  description:
+    "Home of Packages, that speak on how packages work under the hood",
 };
 
 export default function RootLayout({
@@ -34,7 +36,9 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <main>{children}</main>
+          <ViewTransitions>
+            <main>{children}</main>
+          </ViewTransitions>
         </ThemeProvider>
       </body>
     </html>
