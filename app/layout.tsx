@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import {JetBrains_Mono, Syne } from "next/font/google";
 import "./globals.css";
+import { ThemeProvider } from "@/components/layouts/theme-provider";
 
 const syne = Syne({
   variable: "--font-syne",
@@ -23,13 +24,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${jetBrainsMono.className} ${jetBrainsMono.variable} ${syne.variable} antialiased`}
       >
-        <main>
-          {children}
-        </main>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          <main>{children}</main>
+        </ThemeProvider>
       </body>
     </html>
   );

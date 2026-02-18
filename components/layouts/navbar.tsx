@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ThemeToggle } from "./theme-toggle";
 
 const navbarData = [
   {
@@ -34,12 +35,13 @@ export function Navbar() {
               {"/>"}
             </Link>
           ))}
-          <Link
+          {/* <Link
             href="/bcrypt"
             className="font-syne text-text font-bold text-lg bg-secondary-text p-3 rounded-full"
           >
             Start Learning
-          </Link>
+          </Link> */}
+          <ThemeToggle />
         </nav>
       </div>
     </section>
