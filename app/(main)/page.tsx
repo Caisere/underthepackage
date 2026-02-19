@@ -14,6 +14,7 @@ export default function Home() {
       <CTABanner
         title="ready to finally understand your tools?"
         description="Start with something you've already used."
+        style='mb-16'
       />
     </div>
   );
