@@ -2,6 +2,7 @@ import { CATEGORIES } from "@/lib/constant"
 import { Button } from "../ui/button";
 import { Card } from "../layouts/card";
 import type { PackagesCategoriesProps } from "@/app/types";
+import { PackageRequestForm } from "./package-request-form";
 
 
 export function PackagesCategories ({
@@ -28,11 +29,14 @@ export function PackagesCategories ({
       </div>
 
       {filteredPackages.length === 0 ? (
-        <div className="text-center py-20">
-          <p className="text-text-muted text-lg mb-2">No packages found</p>
-          <p className="text-text-secondary text-sm">
-            Try a different search or category
-          </p>
+        <div className="text-center flex flex-col gap-4">
+          <div>
+            <p className="text-text-muted text-lg mb-2">No packages found for the searched name yet.</p>
+            <p className="text-text-secondary text-sm">
+              You can request for the package by clicking the Request Package button below
+            </p>
+          </div>
+          <PackageRequestForm />
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">

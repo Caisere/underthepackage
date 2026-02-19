@@ -3,6 +3,7 @@ import { JetBrains_Mono, Syne } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/layouts/theme-provider";
 import { ViewTransitions } from "next-view-transitions";
+import { Toaster } from "sonner";
 
 const syne = Syne({
   variable: "--font-syne",
@@ -38,6 +39,7 @@ export default function RootLayout({
         >
           <ViewTransitions>
             <main>{children}</main>
+            <Toaster />
           </ViewTransitions>
         </ThemeProvider>
       </body>
