@@ -15,9 +15,11 @@ function MainLayout({ children }: { children: React.ReactNode }) {
         }
       >
         <AppSidebar />
-        <main className="w-full">
-          <SidebarTrigger />
-          {children}
+        <main className="w-full relative">
+          <div className="sticky top-0 right-0 bg-transparent w-1.5 z-40">
+            <SidebarTrigger />
+          </div>
+          <div className="w-full min-h-screen">{children}</div>
         </main>
       </SidebarProvider>
     </div>
