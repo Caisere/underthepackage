@@ -1,28 +1,14 @@
 import { CATEGORIES } from "@/lib/constant"
-import { Link } from "next-view-transitions"
-import { Dispatch, SetStateAction } from "react";
 import { Button } from "../ui/button";
 import { Card } from "../layouts/card";
+import type { PackagesCategoriesProps } from "@/app/types";
 
-type FilteredPackages = {
-  name: string;
-  category: string;
-  description: string;
-  difficulty: string;
-  ready: boolean;
-}
-
-type PackagesStatsProps = {
-  activeCategory: string;
-  setActiveCategory: Dispatch<SetStateAction<string>>,
-  filteredPackages: FilteredPackages[];
-};
 
 export function PackagesCategories ({
   activeCategory,
   setActiveCategory,
   filteredPackages,
-}: PackagesStatsProps) {
+}: PackagesCategoriesProps) {
   return (
     <div className="flex flex-col gap-6 mb-12">
       <div className="grid grid-cols-2 md:flex mx-auto gap-2">

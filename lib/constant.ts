@@ -1,4 +1,38 @@
-export const howItWorks = [
+type HowItWork = {
+  icon: string,
+  title: string,
+  description: string
+}
+
+type PackagesCovered = {
+  name: string;
+  technology: string;
+  description: string;
+  available: boolean;
+  route: string;
+};
+
+type OurApproach = {
+  id: number;
+  title: string;
+  description: string;
+};
+
+type Packages = {
+  name: string;
+  category: string;
+  description: string;
+  difficulty: string;
+  ready: boolean;
+};
+
+type Category = {
+  id: string;
+  label: string;
+};
+
+
+export const howItWorks: HowItWork[] = [
   {
     icon: "🔍",
     title: "Under the Hood",
@@ -19,7 +53,8 @@ export const howItWorks = [
   },
 ];
 
-export const packagesCovered = [
+
+export const packagesCovered: PackagesCovered[] = [
   {
     name: "Bcrypt",
     technology: "security",
@@ -57,7 +92,7 @@ export const packagesCovered = [
   },
 ];
 
-export const ourApproach = [
+export const ourApproach: OurApproach[] = [
   {
     id: 1,
     title: "No jargon for jargon's sake",
@@ -82,7 +117,8 @@ export const ourApproach = [
   },
 ];
 
-export const PACKAGES = [
+
+export const PACKAGES: Packages[] = [
   {
     name: "bcrypt",
     category: "security",
@@ -169,7 +205,7 @@ export const PACKAGES = [
   },
 ];
 
-export const CATEGORIES = [
+export const CATEGORIES: Category[] = [
   { id: "all", label: "All Packages" },
   { id: "security", label: "Security" },
   { id: "http", label: "HTTP" },

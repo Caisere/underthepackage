@@ -1,6 +1,12 @@
 import { Link } from "next-view-transitions";
 
-export function CTABanner ({title, description}:{title: string, description:string}) {
+export function CTABanner({
+  title,
+  description,
+}: {
+  title: string;
+  description: string;
+}) {
   return (
     <div className="mt-20 bg-bg-card border border-border-light rounded-2xl p-12 relative overflow-hidden">
       <div className="absolute top-0 right-0 w-64 h-64 bg-secondary-text opacity-5 rounded-full blur-3xl" />
