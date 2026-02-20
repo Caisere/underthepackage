@@ -6,7 +6,7 @@ export function CTABanner({
   style
 }: {
   title: string;
-  style: string;
+  style?: string;
   description: string;
 }) {
   return (

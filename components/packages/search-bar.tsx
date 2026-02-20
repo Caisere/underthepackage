@@ -1,7 +1,7 @@
 "use client";
 
 import { PACKAGES } from "@/lib/constant";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { PackagesStats } from "./packages-stats";
 import { PackagesCategories } from "./packages-categories";
 import { Button } from "../ui/button";
@@ -12,6 +12,13 @@ export function SearchBar() {
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [showReadyOnly, setShowReadyOnly] = useState<boolean>(false);
+  const inputRef = useRef<HTMLInputElement | null>(null)
+
+  useEffect(() => {
+    if (inputRef.current) {
+      inputRef.current.focus()
+    }
+  })
 
   const filteredPackages = PACKAGES.filter((pkg) => {
     const matchesSearch =
@@ -50,6 +57,7 @@ export function SearchBar() {
           placeholder="Search packages... (bcrypt, axios, dotenv)"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
+          ref={inputRef}
           className="w-full bg-transparent border border-border-light rounded-sm pl-12 pr-4 py-4 text-text-muted placeholder:text-text-muted focus:outline-none focus:border-secondary-text transition-colors font-mono text-sm"
         />
         {searchQuery && (

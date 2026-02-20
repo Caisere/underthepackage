@@ -2,7 +2,14 @@ import { AboutHeroSection } from "@/components/about/about-hero-section";
 import { ForWho } from "@/components/about/for-who";
 import { OurApproach } from "@/components/about/our-approach";
 import { OurMission } from "@/components/about/our-mission";
-import { ourApproach } from "@/lib/constant";
+
+
+export const metadata = {
+  title: "UnderThePackage || Abour",
+  description:
+    "About page of UnderThePackage website. Talked about our mission, vision and every necessary things you need to know about the website.",
+};
+
 
 function Page() {
   return (

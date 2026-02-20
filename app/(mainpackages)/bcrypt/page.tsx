@@ -3,6 +3,10 @@ import { BcryptProblemSolution } from "@/components/bcrypt/bcrypt-problem-soluti
 import { HowBcryptWork } from "@/components/bcrypt/how-bcrypt-work";
 import { PlainPasswordRisk } from "@/components/bcrypt/plain-password-risk";
 
+export const metadata = {
+  title: "UnderThePackage || Bcrypt",
+  description: "The page that explains how Bcrypt works under the hood",
+};
 
 function Page() {
   return (

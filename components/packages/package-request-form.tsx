@@ -94,7 +94,7 @@ export function PackageRequestForm() {
                       {errors?.email.message}
                     </p>
                   )}
-                  <FieldDescription>
+                  <FieldDescription className="text-xs text-text-muted">
                     Your Email is requested for proper notification when the
                     package is available.
                   </FieldDescription>
