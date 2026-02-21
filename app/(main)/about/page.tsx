@@ -13,7 +13,7 @@ export const metadata = {
 
 function Page() {
   return (
-    <main className="flex flex-col gap-8">
+    <main className="flex flex-col gap-4 md:gap-8">
       <AboutHeroSection />
       <OurMission />
       <OurApproach />

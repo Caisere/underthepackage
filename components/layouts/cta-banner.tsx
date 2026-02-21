@@ -16,12 +16,12 @@ export function CTABanner({
         <p className="font-syne text-sm font-semibold text-secondary-text mb-4">
           {title}
         </p>
-        <h2 className="text-3xl font-bold mb-6 max-w-[480px] text-text">
+        <h2 className="text-xl md:text-3xl font-bold mb-6 max-w-[480px] text-text">
           {description}
         </h2>
         <Link
           href="/bcrypt"
-          className="inline-block bg-secondary-text text-bg font-bold text-sm px-7 py-3.5 rounded-lg hover:bg-accent-hover hover:-translate-y-0.5 transition-all"
+          className="inline-block bg-secondary-text text-bg font-bold text-sm px-4 md:px-7 py-3.5 rounded-lg hover:bg-accent-hover hover:-translate-y-0.5 transition-all"
         >
           Start with bcrypt →
         </Link>

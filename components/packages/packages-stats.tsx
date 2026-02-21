@@ -11,7 +11,7 @@ export function PackagesStats({
 }: PackagesStatsProps) {
   return (
     <div className="flex flex-col md:flex-row gap-6 md:gap-0 items-center justify-between mb-8 pb-6 border-b border-[#2a2a2a]">
-      <div className="flex items-center gap-2 text-sm">
+      <div className="flex items-center gap-1 md:gap-2 text-xs md:text-sm">
         <p className="flex gap-2 items-center text-text-secondary">
           <strong className="text-secondary-text font-semibold">
             {readyCount}

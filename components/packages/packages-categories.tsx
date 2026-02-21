@@ -12,7 +12,7 @@ export function PackagesCategories({
 }: PackagesCategoriesProps) {
   return (
     <div className="flex flex-col gap-6 mb-12">
-      <div className="flex md:flex-row items-center justify-between w-full">
+      <div className="flex flex-col gap-4 md:flex-row items-center justify-between w-full">
         <div className="grid grid-cols-2 md:flex gap-2">
           {CATEGORIES.map((cat) => (
             <Button
