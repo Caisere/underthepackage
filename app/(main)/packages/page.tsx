@@ -10,7 +10,7 @@ export const metadata = {
 
 export default function PackagesPage() {
   return (
-    <div className="min-h-screen py-16 pb-24">
+    <div className="min-h-screen py-10 md:py-12">
       <div className="container mx-auto px-6 max-w-[7xl]">
         <PackagesHero />
         <SearchBar />
