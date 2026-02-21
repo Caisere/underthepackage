@@ -131,8 +131,10 @@ export function BcryptCompare() {
               </span>
             </p>
           </div>
-          <div>
-            <p className="text-sm text-text-muted">CORRECT PASSWORD</p>
+          <div className="">
+            <p className="text-sm text-text-muted mb-2 md:mb-0">
+              CORRECT PASSWORD
+            </p>
             <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center">
               <code className="text-green bg-green/20 border p-1 text-sm text-center rounded-sm">
                 <span>myPassword123</span> <span>+</span>{" "}
@@ -149,7 +151,9 @@ export function BcryptCompare() {
             </span>
           </div>
           <div>
-            <p className="text-sm text-text-muted">WRONG PASSWORD</p>
+            <p className="text-sm text-text-muted mb-2 md:mb-0">
+              WRONG PASSWORD
+            </p>
             <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center">
               <code className="text-red-400 bg-red-400/20 border p-1 text-sm text-center rounded-sm">
                 <span>wrongPassword</span> <span>+</span>{" "}
@@ -174,7 +178,7 @@ export function BcryptCompare() {
                 {<span className="text-accent4">hashedPasswordFromDB</span>})
               </span>{" "}
             </span>
-            <span className="text-pink-400 text-xs md:text-sm">
+            <span className="text-pink-400 text-sm">
               if <span className="text-accent5">(</span> isTheSamePassword{" "}
               <span className="text-accent5">) </span>
               <span className="text-green">

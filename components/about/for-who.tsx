@@ -13,7 +13,7 @@ export function ForWho () {
         <code className="border border-border p-1 rounded-sm text-accent4 leading-7">
           bcrypt.hash(){" "}
         </code>
-        for the first time and thought —
+        for the first time and thought 🤔
       </p>
       <span className="text-[12px] md:text-lg  border-l-4 border-l-accent-hover px-8 py-4 bg-accent-hover/10 max-w-[90%] lg:max-w-1/2 rounded-r-sm font-syne tracking-widest">
         &quot;Wait, what did that actually just do?&quot;

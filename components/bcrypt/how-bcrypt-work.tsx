@@ -21,7 +21,7 @@ function HowBcryptPrevent() {
     <>
       <Heading>How Bcrypt Prevent This!</Heading>
       <p className="font-syne">
-        Bcrpt takes user&apos;s{" "}
+        Bcrypt takes user&apos;s{" "}
         <code className="border border-border p-1 rounded-sm font-syne text-accent5">
           plain password
         </code>
@@ -207,7 +207,7 @@ function SaltRound() {
             {<ArrowRight className="hidden md:flex" size={12} />}
             {<ArrowDown className="md:hidden" size={12} />}
             <span className="text-accent5 text-xs md:text-sm">
-              ~100ms — ✅ recommened
+              ~100ms — ✅ recommended
             </span>
           </span>
           <span className="flex flex-col md:flex-row gap-2 items-center">
@@ -220,7 +220,7 @@ function SaltRound() {
             {<ArrowRight className="hidden md:flex" size={12} />}
             {<ArrowDown className="md:hidden" size={12} />}
             <span className="text-accent4 text-xs md:text-sm">
-              ~400ms — more secure
+              ~400ms — more secured
             </span>
           </span>
           <span className="flex flex-col md:flex-row gap-2 items-center">
@@ -233,7 +233,7 @@ function SaltRound() {
             {<ArrowRight className="hidden md:flex" size={12} />}
             {<ArrowDown className="md:hidden" size={12} />}
             <span className="text-red-500 text-xs md:text-sm">
-              ~25s ❌ too slowt
+              ~25s ❌ too slow
             </span>
           </span>
         </div>
@@ -300,9 +300,9 @@ function FinalHash() {
     <section className="flex flex-col gap-2">
       <Heading label="03">The Final Hash — Anatomy</Heading>
       <p className="flex flex-col gap-2 lg:w-[60%] font-syne">
-        The output of bcrypt.hash() is a single string containing everything
-        bcrypt needs to verify a password later — the algorithm label, cost
-        factor, salt, and the scrambled result all baked into one.
+        The output of <code className="text-accent5">bcrypt.hash()</code> is a single string containing
+        everything Bcrypt needs to verify a password later — the algorithm
+        label, cost factor, salt, and the scrambled result all baked into one.
       </p>
       <div className="border p-2 md:w-full rounded-lg mt-4 flex flex-col gap-4">
         <div className="flex flex-col gap-4 md:gap-3">
@@ -390,9 +390,12 @@ function FinalHash() {
               </span>{" "}
             </span>
             <span className="text-text-muted text-xs break-all">
-              $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy 
+              $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
             </span>
-            <span className="text-text-muted text-xs font-syne">The hashed form above is what you want to save in your Database (DB)</span>
+            <span className="text-text-muted text-xs font-syne">
+              The hashed form above is what you want to save in your Database
+              (DB)
+            </span>
           </div>
         </div>
       </div>
