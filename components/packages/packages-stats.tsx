@@ -39,7 +39,7 @@ export function PackagesStats({
         className={`text-sm px-4 py-2 rounded-lg border transition-all duration-300 font-bold cursor-pointer hover:bg-accent-hover hover:text-text ${
           showReadyOnly
             ? "bg-secondary-text text-bg border-secondary-texbg-secondary-text font-semibold"
-            : "bg-transparent text-text-secondary border-border-light hover:border-secondary-text hover:text-secondary-texbg-secondary-text"
+            : "bg-transparent text-text-secondary border-border-light hover:border-secondary-text hover:text-secondary-text"
         }`}
       >
         {showReadyOnly ? "✓ Ready only" : "Show all"}

@@ -21,3 +21,23 @@ export type PackagesStatsProps = {
   setShowReadyOnly: Dispatch<SetStateAction<boolean>>;
   filteredPackages: FilteredPackages[];
 };
+
+export type HowItWork = {
+  icon: string;
+  title: string;
+  description: string;
+};
+
+export type PackagesCovered = {
+  name: string;
+  technology: string;
+  description: string;
+  available: boolean;
+  route: string;
+};
+
+export type OurApproach = {
+  id: number;
+  title: string;
+  description: string;
+};

@@ -49,14 +49,20 @@ export function PackageRequestForm() {
   });
 
   async function handlePackageRequest(data: RequestFormType) {
-    await new Promise((res) => setTimeout(res, 3000));
+    try {
+          await new Promise((res) => setTimeout(res, 3000));
 
-    toast.success(`Request Submitted Successfuly. Thank You! We'll notify you through ${data.email} once the package is available`)
+          toast.success(
+            `Request Submitted Successfuly. Thank You! We'll notify you through ${data.email} once the package is available`,
+          );
 
+          // add request functionality
+          
+          reset();
+    } catch (error) {
+      return error
+    }
 
-    console.log(data);
-
-    reset()
   }
 
   return (
@@ -68,14 +74,18 @@ export function PackageRequestForm() {
           </Button>
         </DialogTrigger>
         <DialogContent className="sm:max-w-sm">
-          <form className="flex flex-col gap-4" onSubmit={handleSubmit(handlePackageRequest)}>
+          <form
+            className="flex flex-col gap-4"
+            onSubmit={handleSubmit(handlePackageRequest)}
+          >
             <DialogHeader>
               <DialogTitle className="text-accent4">
                 Request Package
               </DialogTitle>
               <DialogDescription className="text-xs">
-                Make changes to your profile here. Click save when you&apos;re
-                done.
+                If there are any packages you think you need to better
+                understand how things work under the hood, feel free to request
+                them, we’ll be happy to help.
               </DialogDescription>
             </DialogHeader>
 

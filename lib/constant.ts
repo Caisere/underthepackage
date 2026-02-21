@@ -1,30 +1,5 @@
-type HowItWork = {
-  icon: string,
-  title: string,
-  description: string
-}
+import { FilteredPackages, HowItWork, OurApproach, PackagesCovered } from "@/app/types";
 
-type PackagesCovered = {
-  name: string;
-  technology: string;
-  description: string;
-  available: boolean;
-  route: string;
-};
-
-type OurApproach = {
-  id: number;
-  title: string;
-  description: string;
-};
-
-type Packages = {
-  name: string;
-  category: string;
-  description: string;
-  difficulty: string;
-  ready: boolean;
-};
 
 type Category = {
   id: string;
@@ -118,7 +93,7 @@ export const ourApproach: OurApproach[] = [
 ];
 
 
-export const PACKAGES: Packages[] = [
+export const PACKAGES: FilteredPackages[] = [
   {
     name: "bcrypt",
     category: "security",

@@ -18,7 +18,7 @@ export function SearchBar() {
     if (inputRef.current) {
       inputRef.current.focus()
     }
-  })
+  }, [])
 
   const filteredPackages = PACKAGES.filter((pkg) => {
     const matchesSearch =

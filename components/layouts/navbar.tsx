@@ -18,7 +18,10 @@ export function Navbar() {
     <section className="max-w-7xl w-full mx-auto">
       <div className="flex md:flex-row md:justify-between md:items-center">
         <Logo />
-        <nav className="hidden md:flex gap-4 items-center">
+        <nav
+          className="hidden md:flex gap-4 items-center"
+          aria-label="Main navigation"
+        >
           {navbarData.map((nav) => (
             <Link
               href={nav.route}
