@@ -1,6 +1,8 @@
 import { BcryptCompare } from "@/components/bcrypt/bcrypt-compare";
+import { BcryptFooter } from "@/components/bcrypt/bcrypt-footer";
 import { BcryptHero } from "@/components/bcrypt/bcrypt-hero";
 import { BcryptProblemSolution } from "@/components/bcrypt/bcrypt-problem-solution";
+import { CompletePicture } from "@/components/bcrypt/complete-picture";
 import { HowBcryptWork } from "@/components/bcrypt/how-bcrypt-work";
 import { PlainPasswordRisk } from "@/components/bcrypt/plain-password-risk";
 
@@ -17,6 +19,8 @@ function Page() {
       <PlainPasswordRisk />
       <HowBcryptWork />
       <BcryptCompare />
+      <CompletePicture />
+      <BcryptFooter />
     </main>
   );
 }

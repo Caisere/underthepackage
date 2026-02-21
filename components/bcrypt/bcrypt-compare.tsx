@@ -30,7 +30,7 @@ export function BcryptCompare() {
           the hashed password from the Database (DB) created during
           registration.
         </p>
-        <div className="border p-4 md:w-[80%] rounded-lg mt-4 flex flex-col gap-3">
+        <div className="border p-4 lg:w-[80%] rounded-lg mt-4 flex flex-col gap-3">
           <span className="text-pink-400 text-xs md:text-sm">
             const <span className="text-accent5">isTheSamePassword</span>{" "}
             <span className="text-text-muted">=</span> await{" "}
@@ -72,11 +72,11 @@ export function BcryptCompare() {
           Random Number will always be different for each user&quot;
         </div>
 
-        <div className="border p-4 md:w-[90%] rounded-lg mt-4 flex flex-col gap-3">
+        <div className="border p-4 w-full lg:w-[90%] rounded-lg mt-4 flex flex-col gap-3">
           <p className="text-sm text-text-muted">Verification Flow</p>
           <div>
             <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center">
-              <code className="text-accent5 border p-1 text-sm text-center rounded-sm">
+              <code className="text-green border p-1 text-sm text-center rounded-sm">
                 stored hash
               </code>
               {<ArrowRight className="hidden md:flex" size={12} />}
@@ -86,7 +86,7 @@ export function BcryptCompare() {
               </code>
               {<ArrowRight className="hidden md:flex" size={12} />}
               {<ArrowDown className="md:hidden" size={12} />}
-              <code className="text-accent5 border p-1 text-sm text-center rounded-sm">
+              <code className="text-accent4 border p-1 text-sm text-center rounded-sm">
                 hash input with the extracted salt and saltRound
               </code>
               {<ArrowRight className="hidden md:flex" size={12} />}
