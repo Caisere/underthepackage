@@ -390,7 +390,7 @@ function FinalHash() {
               </span>{" "}
             </span>
             <span className="text-text-muted text-xs">
-              $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
+              $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy <span>{"//"} This is what you want to save in your DB as user&apos;s password</span>
             </span>
           </div>
         </div>

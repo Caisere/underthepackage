@@ -1,3 +1,4 @@
+import { BcryptCompare } from "@/components/bcrypt/bcrypt-compare";
 import { BcryptHero } from "@/components/bcrypt/bcrypt-hero";
 import { BcryptProblemSolution } from "@/components/bcrypt/bcrypt-problem-solution";
 import { HowBcryptWork } from "@/components/bcrypt/how-bcrypt-work";
@@ -15,6 +16,7 @@ function Page() {
       <BcryptProblemSolution />
       <PlainPasswordRisk />
       <HowBcryptWork />
+      <BcryptCompare />
     </main>
   );
 }
