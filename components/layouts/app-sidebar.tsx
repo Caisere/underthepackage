@@ -17,16 +17,6 @@ const packages = [
     route: "/bcrypt",
     available: true,
   },
-  {
-    packageName: "Cors",
-    route: "/cors",
-    available: false,
-  },
-  {
-    packageName: "jsonWebToken",
-    route: "/jwt",
-    available: false,
-  },
 ];
 
 export function AppSidebar() {

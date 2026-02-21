@@ -1,7 +1,7 @@
 export function CompletePicture () {
   return (
     <section className="flex flex-col gap-6">
-      <h1 className="text-4xl text-accent4 font-semibold">
+      <h1 className=" text-xl md:text-3xl lg:text-4xl text-accent4 font-semibold">
         {"//"} The Complete Picture
       </h1>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 font-syne">

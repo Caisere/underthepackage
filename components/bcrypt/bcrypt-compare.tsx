@@ -42,7 +42,7 @@ export function BcryptCompare() {
 
           <span>
             password ={" "}
-            <code className="text-accent3 text-sm">myPassword123</code>
+            <code className="text-green text-sm">myPassword123</code>
           </span>
           <span>
             hashedPasswordFromDB ={" "}
@@ -63,7 +63,7 @@ export function BcryptCompare() {
           and the <span>saltRound (Cost Factor)</span>, and checks if the
           results match.
         </p>
-        <div className="flex justify-center w-[50%] mx-auto text-center mt-4 italic text-sm md:text-[16px] leading-7 ">
+        <div className="flex justify-center w-full md:w-[60%] lg:w-[50%] mx-auto text-center mt-4 italic text-sm md:text-[16px] leading-7 ">
           &quot;Remember, same input, through the same process with the same
           ingredients (value) will provide same output. This is where the Salt
           (The Encoded Random Number generated from the user&apos;s computer
@@ -99,7 +99,7 @@ export function BcryptCompare() {
           <div className="flex flex-col gap-2">
             <p className="text-text-muted">
               <span>stored hash = </span>
-              <span className="text-accent3">
+              <span className="text-green">
                 $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
               </span>
             </p>
@@ -127,7 +127,7 @@ export function BcryptCompare() {
                 </span>
                 <span className="mx-2 font-extrabold">:</span>
                 <span className="text-green">
-                  $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
+                  {/* $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy */}
                 </span>
               </span>
             </p>
