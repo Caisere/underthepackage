@@ -9,15 +9,10 @@ import {
 import { Link } from "next-view-transitions";
 import { ThemeToggle } from "./theme-toggle";
 import { Logo } from "./logo";
+import { SidebarContents } from "./sidebar-contents";
 
 
-const packages = [
-  {
-    packageName: "Bcrypt",
-    route: "/bcrypt",
-    available: true,
-  },
-];
+
 
 export function AppSidebar() {
   return (
@@ -28,18 +23,7 @@ export function AppSidebar() {
 
       <SidebarContent className="px-2">
         <SidebarGroup />
-        {packages.map((pack) => (
-          <Link
-            href={pack.route}
-            key={pack.packageName}
-            className="flex flex-col"
-          >
-            <span>{pack.packageName}</span>
-            <span className="text-[12px]">
-              {!pack.available && "Coming Soon..."}
-            </span>
-          </Link>
-        ))}
+          <SidebarContents />
         <SidebarGroup />
       </SidebarContent>
       <SidebarFooter className="mx-auto">
