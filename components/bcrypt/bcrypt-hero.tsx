@@ -16,13 +16,13 @@ export function BcryptHero () {
         A complete visual walkthrough — from plain text to secure hash, and
         everything in between.
       </p>
-      <Badge variant="outline" className="py-1 px-6 inline-flex gap-2">
+      <Badge variant="outline" className="py-1 px-6 flex gap-2">
         <span className="relative flex h-2 w-2">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent3 opacity/75" />
+          <span className="animate-ping absolute h-full w-full rounded-full bg-accent3 opacity/75" />
           <span className="relative h-2 w-2 bg-accent3 inline-flex rounded-full" />
         </span>
-        <p className="text-sm font-light">
-          npm install bcrypt - pnpm/yarn/bun add bcrypt
+        <p className="text-sm font-syne font-semibold">
+          (npm install/pnpm add) bcrypt
         </p>
       </Badge>
     </section>

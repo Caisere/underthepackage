@@ -1,5 +1,6 @@
 import { Link } from "next-view-transitions";
 import { CurrentYear } from "./current-year";
+import { LogoImage } from "./logo-image";
 
 export function Footer() {
   return (
@@ -11,7 +12,8 @@ export function Footer() {
               href="/"
               className="border-accent text-accent4 font-bold text-lg"
             >
-              {`<UnderThePackage/>`}
+              {/* {`<UnderThePackage/>`} */}
+              <LogoImage />
             </Link>
             <p className="text-sm text-text max-w-[300px] w-full">
               You deserve to understand the tools you build with.

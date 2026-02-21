@@ -31,7 +31,7 @@ export function BcryptCompare() {
           registration.
         </p>
         <div className="border p-4 lg:w-[80%] rounded-lg mt-4 flex flex-col gap-3">
-          <span className="text-pink-400 text-xs md:text-sm">
+          <span className="text-pink-400 text-sm md:text-sm">
             const <span className="text-accent5">isTheSamePassword</span>{" "}
             <span className="text-text-muted">=</span> await{" "}
             <span className="text-green">
@@ -41,12 +41,11 @@ export function BcryptCompare() {
           </span>
 
           <span>
-            password ={" "}
-            <code className="text-green text-sm">myPassword123</code>
+            password = <code className="text-green text-sm">myPassword123</code>
           </span>
           <span>
             hashedPasswordFromDB ={" "}
-            <code className="text-accent2 text-sm">
+            <code className="text-accent2 text-sm break-all">
               $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
             </code>
           </span>
@@ -96,10 +95,10 @@ export function BcryptCompare() {
               </code>
             </span>
           </div>
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-col gap-4 md:gap-3">
             <p className="text-text-muted">
               <span>stored hash = </span>
-              <span className="text-green">
+              <span className="text-green break-all">
                 $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
               </span>
             </p>
@@ -115,19 +114,19 @@ export function BcryptCompare() {
               <span className="text-accent2">
                 {"myPassword123"} + N9qo8uLOickgx2ZMRZoMye + $10 ={" "}
               </span>
-              <span className="text-green">
+              <span className="text-green break-all">
                 $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
               </span>
             </p>
             <p className="text-text-muted">
               <span>compare stored Hash and Newly Hash: </span>
               <span>
-                <span className="text-green">
+                <span className="text-accent-hover font-semibold break-all">
                   $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
                 </span>
                 <span className="mx-2 font-extrabold">:</span>
-                <span className="text-green">
-                  {/* $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy */}
+                <span className="text-accent5 font-semibold break-all">
+                  $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
                 </span>
               </span>
             </p>
@@ -167,7 +166,7 @@ export function BcryptCompare() {
             </span>
           </div>
           <div className="flex flex-col gap-4">
-            <span className="text-pink-400 text-xs md:text-sm">
+            <span className="text-pink-400 text-sm md:text-sm">
               const <span className="text-accent5">isTheSamePassword</span>{" "}
               <span className="text-text-muted">=</span> await{" "}
               <span className="text-green">

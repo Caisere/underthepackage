@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="#0d0d0d"/>
+  
+  <!-- Outer brackets - lighter -->
+  <path d="M120 128L80 256L120 384" stroke="#e8a23a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+  <path d="M392 128L432 256L392 384" stroke="#e8a23a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+  
+  <!-- Middle brackets -->
+  <path d="M160 176L136 256L160 336" stroke="#e8a23a" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  <path d="M352 176L376 256L352 336" stroke="#e8a23a" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  
+  <!-- Inner brackets - brightest -->
+  <path d="M200 216L188 256L200 296" stroke="#e8a23a" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M312 216L324 256L312 296" stroke="#e8a23a" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Center dot -->
+  <circle cx="256" cy="256" r="12" fill="#4ade80"/>
+</svg>

@@ -241,8 +241,8 @@ function SaltRound() {
           <p className="text-text-muted text-sm text-center md:text-start">
             WHAT HAPPENS INSIDE EACH ITERATION
           </p>
-          <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center">
-            <p className="text-text-muted text-xs md:text-sm">round 1</p>
+          <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center border rounded py-1 md:border-none md:rounded-0 md:py-0">
+            <p className="text-text-muted text-xs md:text-sm ">round 1</p>
             {<ArrowRight className="hidden md:flex" size={12} />}
             {<ArrowDown className="md:hidden" size={12} />}
             <p className="flex justify-center items-center gap-2 text-xs md:text-sm">
@@ -251,7 +251,7 @@ function SaltRound() {
               <span>&quot;x7kP9m...&quot;</span>
             </p>
           </span>
-          <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center">
+          <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center border rounded py-1 md:border-none md:rounded-0 md:py-0">
             <p className="text-text-muted text-xs md:text-sm">round 2</p>
             {<ArrowRight className="hidden md:flex" size={12} />}
             {<ArrowDown className="md:hidden" size={12} />}
@@ -261,7 +261,7 @@ function SaltRound() {
               <span>&quot;m2qR4n....&quot;</span>
             </p>
           </span>
-          <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center">
+          <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center border rounded py-1 md:border-none md:rounded-0 md:py-0">
             <p className="text-text-muted text-xs md:text-sm">round 3</p>
             {<ArrowRight className="hidden md:flex" size={12} />}
             {<ArrowDown className="md:hidden" size={12} />}
@@ -273,15 +273,15 @@ function SaltRound() {
           </span>
         </div>
         <div className="mt-4 flex flex-col gap-2">
-          <p className="text-text-muted text-sm text-center md:text-start">
+          <p className="text-text-muted text-xs md:text-sm text-center md:text-start">
             {"//"} Last Iteration for saltRound(10): 1024 hashed string of
             &quot;myPassword123&quot;
           </p>
           <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center">
-            <p className="text-accent4">round 1024</p>
+            <p className="text-accent4 text-xs md:text-sm">round 1024</p>
             {<ArrowRight className="hidden md:flex" size={12} />}
             {<ArrowDown className="md:hidden" size={12} />}
-            <p className="flex justify-center items-center gap-2">
+            <p className="flex justify-center items-center gap-2 text-xs md:text-sm">
               <span>&quot;??...&quot;</span>
               <span>{<ArrowRight className="hidden md:flex" size={12} />}</span>
               <span className="text-green">
@@ -380,7 +380,7 @@ function FinalHash() {
           </span>
         </div>
         <div className="flex flex-col gap-4 md:gap-2 mt-2">
-          <div className="mt-4 flex flex-col gap-2 w-full">
+          <div className="mt-4 flex flex-col gap-2 w-full min-w-0">
             <span className="text-pink-400 text-xs md:text-sm">
               const <span className="text-accent5">hash</span>{" "}
               <span className="text-text-muted">=</span> await{" "}
@@ -389,9 +389,10 @@ function FinalHash() {
                 {<span className="text-accent4">10</span>})
               </span>{" "}
             </span>
-            <span className="text-text-muted text-xs">
-              $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy <span>{"//"} This is what you want to save in your DB as user&apos;s password</span>
+            <span className="text-text-muted text-xs break-all">
+              $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy 
             </span>
+            <span className="text-text-muted text-xs font-syne">The hashed form above is what you want to save in your Database (DB)</span>
           </div>
         </div>
       </div>

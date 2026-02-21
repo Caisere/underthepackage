@@ -1,6 +1,6 @@
 import { Heading } from "../typography/heading";
 
-export function BcryptProblemSolution () {
+export function BcryptProblemSolution() {
   return (
     <section className="flex flex-col gap-3 py-12 border-b border-b-border-light">
       <Heading>What Problem Does bcrypt Solve?</Heading>
@@ -65,13 +65,13 @@ export function BcryptProblemSolution () {
               MyPassword123
             </code>
           </p>
-          <p className="">
+          <p className="flex flex-col md:flex-row justify-center">
             Bcrypt Transform:{" "}
-            <code className="border  border-border p-1 rounded-sm font-syne text-accent5">
+            <code className="border  border-border p-1 rounded-sm font-syne text-accent5 mx-1">
               MyPassword123
             </code>{" "}
             t0{" "}
-            <code className="border border-border p-1 rounded-sm font-syne text-green">
+            <code className="border border-border p-1 rounded-sm font-syne text-green break-all ml-1">
               $2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl...
             </code>
           </p>

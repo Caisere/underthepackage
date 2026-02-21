@@ -13,7 +13,7 @@ export const metadata = {
 
 function Page() {
   return (
-    <main className="px-12 mx-auto py-2 flex flex-col gap-16 w-full">
+    <main className="px-12 mx-auto py-2 flex flex-col gap-8 md:gap-16 w-full">
       <BcryptHero />
       <BcryptProblemSolution />
       <PlainPasswordRisk />
