@@ -26,6 +26,7 @@ import { Spinner } from "../ui/spinner";
 import { toast } from "sonner";
 
 const FormSchema = z.object({
+  name: z.string().min(1, {message: 'Name is required'}),
   email: z.string().email({ message: "Invalid email address" }),
   packageName: z
     .string()
@@ -33,6 +34,11 @@ const FormSchema = z.object({
 });
 
 type RequestFormType = z.infer<typeof FormSchema>;
+
+type ResendResponseType = {
+  status: string,
+  message: string
+}
 
 export function PackageRequestForm() {
   const {
@@ -45,20 +51,45 @@ export function PackageRequestForm() {
     defaultValues: {
       email: "",
       packageName: "",
+      name: ""
     },
   });
 
-  async function handlePackageRequest(data: RequestFormType) {
+  async function handlePackageRequest(requestData: RequestFormType) {
     try {
-          await new Promise((res) => setTimeout(res, 3000));
 
-          toast.success(
-            `Request Submitted Successfuly. Thank You! We'll notify you through ${data.email} once the package is available`,
-          );
+      const {name, email, packageName} = requestData
 
-          // add request functionality
-          
-          reset();
+      if(!name && !email && !packageName) {
+        return
+      }
+
+      // const response = await fetch('/api/emails', {
+      //   method: "POST",
+      //   headers: {
+      //     "Content-Type": "application/json"
+      //   },
+      //   body: JSON.stringify({name, email, packageName})
+      // })
+
+      // if (!response.ok) {
+      //   toast.error('failed to send')
+      //   return
+      // }
+
+      // const data = await response.json()
+
+      // toast.success(data.message);
+
+      await new Promise((res) => setTimeout(res, 3000));
+
+      toast.success(
+        `Request Submitted Successfuly. Thank You! We'll notify you through ${requestData.email} once the package is available`,
+      );
+
+      // add request functionality
+
+      reset();
     } catch (error) {
       return error
     }
@@ -91,6 +122,24 @@ export function PackageRequestForm() {
 
             <FieldGroup className="mt-4">
               <FieldSet>
+                <Field>
+                  <FieldLabel htmlFor="name">Name</FieldLabel>
+                  <Input
+                    id="name"
+                    type="text"
+                    placeholder="Full Name"
+                    {...register("name")}
+                  />
+                  {errors?.name && (
+                    <p className="text-xs text-red-400">
+                      {errors?.name.message}
+                    </p>
+                  )}
+                  {/* <FieldDescription className="text-xs text-text-muted">
+                    Your Email is requested for proper notification when the
+                    package is available.
+                  </FieldDescription> */}
+                </Field>
                 <Field>
                   <FieldLabel htmlFor="email">Email</FieldLabel>
                   <Input
