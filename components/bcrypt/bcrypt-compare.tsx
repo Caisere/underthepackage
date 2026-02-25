@@ -30,7 +30,7 @@ export function BcryptCompare() {
           the hashed password from the Database (DB) created during
           registration.
         </p>
-        <div className="border p-4 lg:w-[80%] rounded-lg mt-4 flex flex-col gap-3">
+        <div className="border p-4 lg:w-[80%] rounded-lg mt-4 flex flex-col gap-3 bg-stone-50 dark:bg-bg-card">
           <span className="text-pink-400 text-sm md:text-sm">
             const <span className="text-accent5">isTheSamePassword</span>{" "}
             <span className="text-text-muted">=</span> await{" "}
@@ -71,7 +71,7 @@ export function BcryptCompare() {
           Random Number will always be different for each user&quot;
         </div>
 
-        <div className="border p-4 w-full lg:w-[90%] rounded-lg mt-4 flex flex-col gap-3">
+        <div className="border p-4 w-full lg:w-[90%] rounded-lg mt-4 flex flex-col gap-3 bg-stone-50 dark:bg-bg-card">
           <p className="text-sm text-text-muted">Verification Flow</p>
           <div>
             <span className="flex flex-col md:flex-row gap-3 md:gap-2 items-center">

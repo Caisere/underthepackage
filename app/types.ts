@@ -6,6 +6,7 @@ export type FilteredPackages = {
   description: string;
   difficulty: string;
   ready: boolean;
+  route: string;
 };
 
 export type PackagesCategoriesProps = {

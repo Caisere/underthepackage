@@ -100,6 +100,7 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Hash passwords securely with salt rounds",
     difficulty: "beginner",
     ready: true,
+    route: "/bcrypt"
   },
   {
     name: "jsonwebtoken",
@@ -107,6 +108,7 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Sign and verify JSON Web Tokens for auth",
     difficulty: "beginner",
     ready: false,
+    route: "/bcrypt"
   },
   {
     name: "axios",
@@ -114,6 +116,7 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Promise-based HTTP client for browser and Node",
     difficulty: "beginner",
     ready: false,
+    route: "/bcrypt"
   },
   {
     name: "dotenv",
@@ -121,6 +124,7 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Load environment variables from .env files",
     difficulty: "beginner",
     ready: false,
+    route: "/bcrypt"
   },
   {
     name: "cors",
@@ -128,6 +132,8 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Enable Cross-Origin Resource Sharing in Express",
     difficulty: "beginner",
     ready: false,
+
+    route: "/bcrypt"
   },
   {
     name: "mongoose",
@@ -135,6 +141,8 @@ export const PACKAGES: FilteredPackages[] = [
     description: "MongoDB object modeling for Node.js",
     difficulty: "intermediate",
     ready: false,
+
+    route: "/bcrypt"
   },
   {
     name: "helmet",
@@ -142,6 +150,8 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Secure Express apps with HTTP headers",
     difficulty: "beginner",
     ready: false,
+
+    route: "/bcrypt"
   },
   {
     name: "multer",
@@ -149,6 +159,8 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Handle multipart/form-data file uploads",
     difficulty: "intermediate",
     ready: false,
+
+    route: "/bcrypt"
   },
   {
     name: "express-validator",
@@ -156,6 +168,8 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Validate and sanitize request data",
     difficulty: "beginner",
     ready: false,
+
+    route: "/bcrypt"
   },
   {
     name: "node-fetch",
@@ -163,6 +177,8 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Fetch API for Node.js",
     difficulty: "beginner",
     ready: false,
+
+    route: "/bcrypt"
   },
   {
     name: "passport",
@@ -170,6 +186,8 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Authentication middleware with 500+ strategies",
     difficulty: "intermediate",
     ready: false,
+
+    route: "/bcrypt"
   },
   {
     name: "winston",
@@ -177,6 +195,7 @@ export const PACKAGES: FilteredPackages[] = [
     description: "Versatile logging library for Node.js",
     difficulty: "intermediate",
     ready: false,
+    route: "/bcrypt"
   },
 ];
 

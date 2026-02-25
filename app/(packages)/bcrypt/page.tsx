@@ -5,8 +5,9 @@ import { BcryptProblemSolution } from "@/components/bcrypt/bcrypt-problem-soluti
 import { CompletePicture } from "@/components/bcrypt/complete-picture";
 import { HowBcryptWork } from "@/components/bcrypt/how-bcrypt-work";
 import { PlainPasswordRisk } from "@/components/bcrypt/plain-password-risk";
+import {Metadata} from "next";
 
-export const metadata = {
+export const metadata:Metadata = {
   title: "UnderThePackage || Bcrypt",
   description: "The page that explains how Bcrypt works under the hood",
 };

@@ -13,9 +13,10 @@ import { Link } from "next-view-transitions";
 export function AppSidebar() {
   return (
     <Sidebar className="bg-bg">
-      <SidebarHeader className="flex justify-center items-center border-b ">
-        <Link href="/">
+      <SidebarHeader className="flex justify-center items-start border-b ">
+        <Link href="/" className='flex items-center gap-2 text-sm text-text-muted font-syne font-semibold'>
           <LogoImage width={30} height={30} />
+            <span className='hover:text-accent-hover transition-colors duration-300'>Home</span>
         </Link>
       </SidebarHeader>
 

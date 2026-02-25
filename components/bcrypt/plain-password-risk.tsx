@@ -17,7 +17,7 @@ export function PlainPasswordRisk () {
           <li className="">
             Storing Plain Passwords = You keep a master notebook in the lobby
             (Reception) that lists:
-            <div className="border p-4 md:w-[80%] rounded-lg mt-4 flex flex-col gap-3">
+            <div className="border p-4 md:w-[80%] rounded-lg mt-4 flex flex-col gap-3 bg-stone-50 dark:bg-bg-card">
               <span>
                 Apartment 1:{" "}
                 <code className="border border-border p-1 rounded-sm text-sm font-syne text-accent2">

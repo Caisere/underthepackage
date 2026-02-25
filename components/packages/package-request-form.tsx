@@ -35,10 +35,10 @@ const FormSchema = z.object({
 
 type RequestFormType = z.infer<typeof FormSchema>;
 
-type ResendResponseType = {
-  status: string,
-  message: string
-}
+// type ResendResponseType = {
+//   status: string,
+//   message: string
+// }
 
 export function PackageRequestForm() {
   const {

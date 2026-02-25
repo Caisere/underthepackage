@@ -85,7 +85,7 @@ function Salt() {
           </li>
         </ul>
       </div>
-      <div className="border p-4 md:w-full rounded-lg mt-4 flex flex-col gap-4">
+      <div className="border p-4 md:w-full rounded-lg mt-4 flex flex-col gap-4 bg-stone-50 dark:bg-bg-card">
         <span className="flex flex-col gap-2">
           <p className="text-sm text-text-muted">SALT GENERATION</p>
           <span className="flex flex-col md:flex-row gap-2 items-center">
@@ -181,7 +181,7 @@ function SaltRound() {
         </ul>
         <span>More blending = harder to guess the original fruit.</span>
       </div>
-      <div className="border p-2 md:w-full rounded-lg mt-4 flex flex-col gap-4">
+      <div className="border p-2 md:w-full rounded-lg mt-4 flex flex-col gap-4 bg-stone-50 dark:bg-bg-card">
         <div className="flex flex-col gap-4 md:gap-3">
           <p className="text-sm text-text-muted">ITERATION PER SALT-ROUND</p>
           <span className="flex flex-col md:flex-row gap-2 items-center">
@@ -304,7 +304,7 @@ function FinalHash() {
         everything Bcrypt needs to verify a password later — the algorithm
         label, cost factor, salt, and the scrambled result all baked into one.
       </p>
-      <div className="border p-2 md:w-full rounded-lg mt-4 flex flex-col gap-4">
+      <div className="border p-2 md:w-full rounded-lg mt-4 flex flex-col gap-4 bg-stone-50 dark:bg-bg-card">
         <div className="flex flex-col gap-4 md:gap-3">
           <p className="text-sm text-text-muted">COMPLETE HASH OUTPUT</p>
           <span className="flex flex-col md:flex-row gap-2 items-center">
@@ -361,7 +361,7 @@ function FinalHash() {
           </span>
         </div>
       </div>
-      <div className="border p-2 md:w-full rounded-lg mt-4 flex flex-col gap-4">
+      <div className="border p-2 md:w-full rounded-lg mt-4 flex flex-col gap-4 bg-stone-50 dark:bg-bg-card">
         <div className="flex flex-col gap-4 md:gap-3">
           <p className="text-sm text-text-muted">PUTTING IT ALL TOGETHER</p>
           <span className="flex flex-col md:flex-row gap-2 items-center">

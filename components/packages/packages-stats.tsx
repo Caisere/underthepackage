@@ -36,10 +36,10 @@ export function PackagesStats({
 
       <Button
         onClick={() => setShowReadyOnly(!showReadyOnly)}
-        className={`text-sm px-4 py-2 rounded-lg border transition-all duration-300 font-bold cursor-pointer hover:bg-accent-hover hover:text-text ${
+        className={`text-sm px-4 py-2 rounded-lg border transition-all duration-300 font-bold cursor-pointer hover:bg-accent-hover ${
           showReadyOnly
-            ? "bg-secondary-text text-bg border-secondary-texbg-secondary-text font-semibold"
-            : "bg-transparent text-text-secondary border-border-light hover:border-secondary-text hover:text-secondary-text"
+            ? "bg-secondary-text text-bg border-secondary-text  font-semibold"
+            : "bg-transparent text-text-secondary border-border-light hover:border-secondary-text hover:text-text"
         }`}
       >
         {showReadyOnly ? "✓ Ready only" : "Show all"}

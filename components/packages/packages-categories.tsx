@@ -47,6 +47,7 @@ export function PackagesCategories({
               category={pkg.category}
               description={pkg.description}
               difficulty={pkg.difficulty}
+              route={pkg.route}
             />
           ))}
         </div>

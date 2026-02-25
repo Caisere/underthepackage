@@ -2,9 +2,10 @@ import { AboutHeroSection } from "@/components/about/about-hero-section";
 import { ForWho } from "@/components/about/for-who";
 import { OurApproach } from "@/components/about/our-approach";
 import { OurMission } from "@/components/about/our-mission";
+import {Metadata} from "next";
 
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "UnderThePackage || Abour",
   description:
     "About page of UnderThePackage website. Talked about our mission, vision and every necessary things you need to know about the website.",

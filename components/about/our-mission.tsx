@@ -50,7 +50,7 @@ export function OurMission () {
           who are still figuring things out — and aren&apos;t ashamed of it.
         </p>
       </div>
-      <div className="max-w-[350px] border-l-4 border border-l-accent-hover px-6 py-8 rounded-lg text-muted-foreground sticky top-0 right-0 z-40 md:z-0 bg-bg">
+      <div className="max-w-[350px] border-l-4 border border-l-accent-hover px-6 py-8 rounded-lg text-muted-foreground sticky top-0 right-0 z-40 md:z-0 bg-stone-50 dark:bg-bg-card">
         <div className="flex flex-col gap-1 w-[90%] text-[12px] md:text-sm font-syne">
           <span>
             The best engineers aren&apos;t the ones who know the most packages.

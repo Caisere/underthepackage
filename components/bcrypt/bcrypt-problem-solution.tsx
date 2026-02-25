@@ -22,7 +22,7 @@ export function BcryptProblemSolution() {
             Trust me, You Don&apos;t want that!
           </code>
         </span>
-        <div className="border p-4 md:w-[80%] rounded-lg mt-4 flex flex-col gap-3">
+        <div className="border p-4 md:w-[80%] rounded-lg mt-4 flex flex-col gap-3 bg-stone-50 dark:bg-bg-card">
           <p>User input a password</p>
           <span className="text-text-muted text-sm">
             Everything starts with the plain text password the user types. This
@@ -58,7 +58,7 @@ export function BcryptProblemSolution() {
           data that cannot be reversed. Even if hackers steal the database, they
           can&apos;t figure out the original passwords
         </span>
-        <div className="flex flex-col items-start gap-4 mx-auto mt-5 justify-center">
+        <div className="flex flex-col items-start gap-4 mx-auto mt-5 justify-center border p-4 rounded-lg bg-stone-50 dark:bg-bg-card">
           <p>
             User Enters:{" "}
             <code className="border border-border p-1 rounded-sm font-syne text-accent5">
