@@ -13,7 +13,7 @@ export function OurApproach () {
         {ourApproach.map((approach) => (
           <div
             key={approach.id}
-            className="bg-card border border-border rounded-lg p-6 flex gap-[14px] transition-colors duration-200 hover:border-accent4 hover:-translate-y-[3px] font-syne"
+            className="bg-card border border-border rounded-lg p-6 flex gap-3.5 transition-colors duration-200 hover:border-accent4 hover:-translate-y-[3px] font-syne"
           >
             <span className="text-accent-hover text-lg md:text-xl lg:text-2xl">
               0{approach.id}

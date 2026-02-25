@@ -7,7 +7,7 @@ export function BcryptProblemSolution() {
       <div className="flex flex-col gap-2 md:ml-4 lg:w-[60%] font-syne">
         <p className="text-accent2 font-bold">The Problem:</p>
         <span className="text-lg">
-          If you store user signup data, including passwords — in plain text,
+          If you store user signup data, including passwords, in plain text,
           anyone who gains access to your database can immediately see and use
           those credentials. A hacker could copy a user’s email and password,
           log in as them without resistance, and take full control of their
