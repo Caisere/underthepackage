@@ -1,8 +1,9 @@
 import { CTABanner } from "@/components/layouts/cta-banner";
 import { PackagesHero } from "@/components/packages/packages-hero";
 import { SearchBar } from "@/components/packages/search-bar";
+import {Metadata} from "next";
 
-export const metadata = {
+export const metadata:Metadata = {
   title: "UnderThePackage || Package",
   description: "This page list all available packages, incoming packages and ability to request for unavailable packages",
 };

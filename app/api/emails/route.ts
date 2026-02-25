@@ -17,10 +17,10 @@ export async function POST(req: NextRequest) {
     }
 
     const { data, error } = await resend.emails.send({
-      from: 'onboarding@resend.dev',
+      from: 'onboarding@resend.dev', //TODO replace with real domain in production
       to: email,
       subject: "Package Request on UnderThePackage",
-      html: "<p>Your Request for a Package has been successfully submitted and you'll be notify once it's available. Thanks</p>",
+      html: "<p>Your Request for a Package has been successfully submitted and you'll be notify once it's available. Thanks</p>", //TODO - replace with react.email component for better email templeate
     });
 
     if (error) {

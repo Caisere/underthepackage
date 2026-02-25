@@ -6,6 +6,7 @@ type CardProps = {
   description: string;
   difficulty?: string;
   ready: boolean;
+  route: string
 };
 
 export function Card({
@@ -13,7 +14,7 @@ export function Card({
   category,
   description,
   difficulty,
-  ready,
+  ready, route,
 }: CardProps) {
   return (
     <div
@@ -55,7 +56,7 @@ export function Card({
 
         {ready ? (
           <Link
-            href={`/${name}`}
+            href={`${route}`}
             className="text-sm font-semibold text-secondary-text hover:tracking-wide transition-all"
           >
             Explore →

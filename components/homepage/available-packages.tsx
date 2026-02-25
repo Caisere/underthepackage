@@ -18,7 +18,7 @@ export function AvailablePackages () {
               ready={el.available}
               description={el.description}
               category={el.technology}
-              
+              route={el.route}
             />
           ))}
         </div>
