@@ -84,7 +84,7 @@ export function PackageRequestForm() {
       await new Promise((res) => setTimeout(res, 3000));
 
       toast.success(
-        `Request Submitted Successfuly. Thank You! We'll notify you through ${requestData.email} once the package is available`,
+        `Request Submitted Successfully. Thank You! We'll notify you through ${requestData.email} once the package is available`,
       );
 
       // add request functionality
