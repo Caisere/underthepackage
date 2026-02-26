@@ -17,9 +17,9 @@ export function BcryptProblemSolution() {
         <span className="text-lg">
           In short, failing to properly protect stored passwords turns a single
           database breach into a full-scale account takeover risk for every
-          user.{" "}
+          user on your platform.{" "}
           <code className="border border-border p-1 rounded-sm font-syne text-red-400">
-            Trust me, You Don&apos;t want that!
+            One breach. Every account. That&apos;s the risk.
           </code>
         </span>
         <div className="border p-4 md:w-[80%] rounded-lg mt-4 flex flex-col gap-3 bg-stone-50 dark:bg-bg-card">

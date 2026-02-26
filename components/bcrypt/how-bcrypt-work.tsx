@@ -41,7 +41,7 @@ function HowBcryptPrevent() {
       </p>
       <span className="font-syne">But wait 🤔</span>{" "}
       <span className="font-syne underline">
-        What is Salt and saltRound/Cost Fastor?
+        What is Salt and saltRound/Cost Factor?
       </span>
     </>
   );
@@ -79,7 +79,7 @@ function Salt() {
             <ul className="list-decimal ml-6">
               <li>Uppercase letters (A-Z)</li>
               <li>Lowercase letters (a-z)</li>
-              <li>Numbeers (0-9)</li>
+              <li>Numbers (0-9)</li>
               <li>. and /</li>
             </ul>
           </li>
@@ -372,7 +372,7 @@ function FinalHash() {
               random salt
             </code>
             <code className="border border-border p-1 rounded-sm font-syne text-green text-sm">
-              1024 scrambles
+              1024 iterations
             </code>
             <code className="border border-border p-1 rounded-sm font-syne text-red-500 text-sm">
               final hash
