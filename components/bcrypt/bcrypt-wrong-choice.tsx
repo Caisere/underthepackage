@@ -31,6 +31,7 @@ export function BcryptWrongChoice() {
                 <p>If what you&apos;re hashing isn&apos;t a secret, like generating a unique ID from a filename, or fingerprinting a request, bcrypt is massive overkill. The cost factor that protects passwords just adds unnecessary latency here. Use a fast hash function instead.</p>
               </div>
             </div>
+          <p className='text-text-muted text-sm sm:text-lg text-center w-full sm:w-[60%] mx-auto'>The rule is simple: bcrypt is for passwords. For everything else, ask what the data actually needs — reversibility, speed, or uniqueness — and pick accordingly.</p>
         </section>
     )
 }
