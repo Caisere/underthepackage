@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Heading } from "../typography/heading";
+// import bcryptFlowImage from '/bcryptFlow1.png'
 
 export function PlainPasswordRisk () {
   return (
