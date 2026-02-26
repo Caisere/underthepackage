@@ -1,6 +1,7 @@
 import { Link } from "next-view-transitions";
 import { ThemeToggle } from "./theme-toggle";
 import { Logo } from "./logo";
+import {MobileHamburger} from "@/components/layouts/mobile-hamburger";
 
 const navbarData = [
   {
@@ -16,7 +17,7 @@ const navbarData = [
 export function Navbar() {
   return (
     <section className="max-w-7xl w-full mx-auto">
-      <div className="flex md:flex-row md:justify-between md:items-center">
+      <div className="flex flex-row justify-between md:items-center">
         <Logo />
         <nav
           className="hidden md:flex gap-4 items-center"
@@ -35,6 +36,7 @@ export function Navbar() {
           ))}
           <ThemeToggle />
         </nav>
+        {/*<MobileHamburger />*/}
       </div>
     </section>
   );
