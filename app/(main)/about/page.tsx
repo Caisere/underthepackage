@@ -6,7 +6,7 @@ import {Metadata} from "next";
 
 
 export const metadata: Metadata = {
-  title: "UnderThePackage || Abour",
+  title: "UnderThePackage || About",
   description:
     "About page of UnderThePackage website. Talked about our mission, vision and every necessary things you need to know about the website.",
 };

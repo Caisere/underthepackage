@@ -3,7 +3,7 @@ export function OurMission () {
     <section className="flex flex-col-reverse gap-2 md:flex-row items-start justify-between border-b border-b-border-light/20 py-12 relative">
       <div className="flex flex-col gap-4 max-w-100 md:max-w-150 lg:max-w-175 w-full text-muted-foreground text-[16px] md:text-lg  lg:text-xl font-syne">
         <p className="leading-9 -tracking-wide">
-          Every junior developer knows the feeling — you follow the docs, the
+          Every developer knows the feeling, you follow the docs, the
           code works, and you move on. But{" "}
           <span className="text-accent2 dark:text-text font-bold">
             &quot;it works&quot;
@@ -17,7 +17,7 @@ export function OurMission () {
         <p className="leading-9 -tracking-wide">
           That gap shows up in debugging, in interviews, and in the quiet moment
           when a colleague asks you to explain something you&apos;ve used a
-          dozen times. You open your mouth and realize — you can use it, but you
+          dozen times. You open your mouth and realize, you can use it, but you
           can&apos;t explain it.
         </p>
         <p className="leading-9 -tracking-wide">
@@ -33,7 +33,7 @@ export function OurMission () {
           <span className="text-accent-hover font-semibold">
             visual breakdown{" "}
           </span>
-          visual breakdown that shows you the flow, a{" "}
+          that shows you the flow, a{" "}
           <span className="text-accent-hover font-semibold">
             real-life analogy{" "}
           </span>{" "}
