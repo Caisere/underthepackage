@@ -4,7 +4,7 @@ import { Heading } from "../typography/heading";
 
 export function PlainPasswordRisk () {
   return (
-    <section className="flex flex-col gap-3 pb-12 border-b border-b-border-light">
+    <section className="flex flex-col gap-3 pb-12 border-b border-stone-300 dark:border-stone-800">
       <Heading>Why Is Storing Plain Passwords a Huge Problem?</Heading>
       <div className="flex flex-col gap-4">
         <p className="text-accent2">

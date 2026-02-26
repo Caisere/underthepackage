@@ -2,7 +2,7 @@ import { Heading } from "../typography/heading";
 
 export function BcryptProblemSolution() {
   return (
-    <section className="flex flex-col gap-3 py-12 border-b border-b-border-light">
+    <section className="flex flex-col gap-3 py-12 border-b border-stone-300 dark:border-stone-800">
       <Heading>What Problem Does bcrypt Solve?</Heading>
       <div className="flex flex-col gap-2 md:ml-4 lg:w-[60%] font-syne">
         <p className="text-accent2 font-bold">The Problem:</p>

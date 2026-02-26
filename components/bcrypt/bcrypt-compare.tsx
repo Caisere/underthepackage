@@ -3,7 +3,7 @@ import { Heading } from "../typography/heading";
 
 export function BcryptCompare() {
   return (
-    <section className="font-syne flex flex-col gap-6">
+    <section className="font-syne flex flex-col gap-6 border-b pb-12 border-stone-300 dark:border-stone-800">
       <div className="flex flex-col gap-2">
         <Heading>What Happened During User Login</Heading>
         <p>

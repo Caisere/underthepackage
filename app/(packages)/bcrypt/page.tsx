@@ -6,6 +6,7 @@ import { CompletePicture } from "@/components/bcrypt/complete-picture";
 import { HowBcryptWork } from "@/components/bcrypt/how-bcrypt-work";
 import { PlainPasswordRisk } from "@/components/bcrypt/plain-password-risk";
 import {Metadata} from "next";
+import {BcryptWrongChoice} from "@/components/bcrypt/bcrypt-wrong-choice";
 
 export const metadata:Metadata = {
   title: "UnderThePackage || Bcrypt",
@@ -20,6 +21,7 @@ function Page() {
       <PlainPasswordRisk />
       <HowBcryptWork />
       <BcryptCompare />
+      <BcryptWrongChoice />
       <CompletePicture />
       <BcryptFooter />
     </main>

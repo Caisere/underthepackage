@@ -3,7 +3,7 @@ import { Heading } from "../typography/heading";
 
 export function HowBcryptWork() {
   return (
-    <section className="flex flex-col gap-3 pb-12 border-b border-b-border-light">
+    <section className="flex flex-col gap-3 border-b pb-12 border-stone-300 dark:border-stone-800">
       <HowBcryptPrevent />
       {/* Salt */}
       <Salt />
