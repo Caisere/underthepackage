@@ -4,7 +4,7 @@
 
 **UnderThePackage** is an open-source educational platform that explains how popular npm packages work under the hood — using plain language, real-life analogies, and annotated code walkthroughs.
 
-Live at **[underthepackage.dev](https://underthepackage.dev)**
+Live at **[underthepackage.vercel.app](https://underthepackage.vercel.app)**
 
 ---
 
@@ -140,4 +140,4 @@ This project is open source. See the repository for license details.
 
 ---
 
-Built for curious developers. **[underthepackage.dev](https://underthepackage.dev)**
+Built for curious developers. **[underthepackage](https://underthepackage.vercel.app)**
